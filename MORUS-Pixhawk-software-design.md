@@ -1,9 +1,8 @@
 # List of used modules
 * [[Device drivers | Device drivers]]
 * Sensors check state machine
-* PX4 UAVCAN node
+* [[UAVCAN node | PX4 UAVCAN Node]] 
 * PX4 state machine
-* Attitude estimator
-* Position estimator
-* Attitude controller
-* Position controller
+* [[Attitude and position estimator | Attitude and position estimator ]]
+* [[Attitude controller | Attitude controller]]
+* [[Position controller | Position controller]]
