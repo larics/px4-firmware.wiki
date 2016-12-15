@@ -3,13 +3,13 @@
 
 ### sensors
 1. Subscribed topics
-    * differential pressure
-    * vehicle_control_mode
-    * parameter_update
-    * actuator_controls_0
+    * [differential pressure](https://github.com/larics/px4-firmware/blob/morus_master/msg/differential_pressure.msg)
+    * [vehicle_control_mode](https://github.com/larics/px4-firmware/blob/morus_master/msg/vehicle_control_mode.msg)
+    * [parameter_update](https://github.com/larics/px4-firmware/blob/morus_master/msg/parameter_update.msg)
+    * [actuator_controls_0](https://github.com/larics/px4-firmware/blob/morus_master/msg/actuator_controls.msg)
 
 2. Published topics
-    * sensor_combined
+    * [sensor_combined](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_combined.msg)
 
 3. Parameters
     * CAL_GYRO1_XOFF
