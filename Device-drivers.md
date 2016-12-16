@@ -16,6 +16,7 @@
 
 2. Published topics
     * [sensor_combined](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_combined.msg)
+    * [sensor_preflight](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_preflight.m)
 
 3. Parameters
     * CAL_GYRO1_XOFF
