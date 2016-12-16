@@ -3,6 +3,10 @@
 
 ### sensors
 1. Subscribed topics
+    * [sensor_gyro](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_gyro.msg)
+    * [sensor_accel](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_accel.msg)
+    * [sensor_mag](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_mag.msg)
+    * [sensor_baro](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_baro.msg)
     * [differential pressure](https://github.com/larics/px4-firmware/blob/morus_master/msg/differential_pressure.msg)
     * [vehicle_control_mode](https://github.com/larics/px4-firmware/blob/morus_master/msg/vehicle_control_mode.msg)
     * [parameter_update](https://github.com/larics/px4-firmware/blob/morus_master/msg/parameter_update.msg)
