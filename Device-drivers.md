@@ -9,8 +9,10 @@
     * [sensor_baro](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_baro.msg)
     * [differential pressure](https://github.com/larics/px4-firmware/blob/morus_master/msg/differential_pressure.msg)
     * [vehicle_control_mode](https://github.com/larics/px4-firmware/blob/morus_master/msg/vehicle_control_mode.msg)
-    * [parameter_update](https://github.com/larics/px4-firmware/blob/morus_master/msg/parameter_update.msg)
+    * [input_rc](https://github.com/larics/px4-firmware/blob/morus_master/msg/input_rc.msg)
+    * [rc_parameter_map](https://github.com/larics/px4-firmware/blob/morus_master/msg/rc_parameter_map.msg)
     * [actuator_controls_0](https://github.com/larics/px4-firmware/blob/morus_master/msg/actuator_controls.msg)
+    * [parameter_update](https://github.com/larics/px4-firmware/blob/morus_master/msg/parameter_update.msg)
 
 2. Published topics
     * [sensor_combined](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_combined.msg)
