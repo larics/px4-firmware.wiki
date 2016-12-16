@@ -3,6 +3,8 @@
 
 ### ekf2
 1. Subscribed topics
+    * sensors_range_flag (from [[sensors_sm | Sensors check state machine]])  
+    * sensors_timeout_flag (from [[sensors_sm | Sensors check state machine]])
     * [sensor_combined](https://github.com/larics/px4-firmware/blob/morus_master/msg/sensor_combined.msg) (from [[sensors | Device drivers]])
     * [vision_position_estimate](https://github.com/larics/px4-firmware/blob/morus_master/msg/vision_position_estimate.msg)
     * [vehicle_gps_position](https://github.com/larics/px4-firmware/blob/morus_master/msg/vehicle_gps_position.msg)
