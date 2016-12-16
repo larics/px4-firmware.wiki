@@ -16,7 +16,9 @@
 
 
 2. Published topics
-    
+    * gm_status
+    * bat_status
+    * mission_status
 
-3. [Parameters](https://github.com/larics/px4-firmware/blob/morus_master/src/modules/ekf2/ekf2_params.c)
+3. Parameters
     
