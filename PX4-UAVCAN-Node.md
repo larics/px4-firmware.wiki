@@ -14,6 +14,8 @@
     * mm_reference (from [[attitude_controller | Attitude controller]])
     * [mc_att_ctrl_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/mc_att_ctrl_status.msg) (from [[attitude_controller | Attitude controller]])
 
+    * ll_mission_status (from [[controller_sm | Controller state machine]])
+
 
 2. Published topics
     * gm_status
