@@ -14,3 +14,4 @@
     * [mc_att_ctrl_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/mc_att_ctrl_status.msg)
 
 3. Parameters
+    * The list of parameters for position and velocity control can be found [here](https://github.com/larics/morus_attitude_control/blob/master/attitude_control_params.c)
