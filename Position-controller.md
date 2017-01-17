@@ -15,3 +15,4 @@
     * gm_setpoint
 
 3. Parameters
+    * The list of parameters can be found [here](https://github.com/larics/morus_position_control/blob/master/position_control_params.c)
