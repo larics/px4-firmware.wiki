@@ -18,8 +18,7 @@
 
 
 2. Published topics
-    * gm_status
-    * bat_status
+    * sensors_acu
     * mission_status
 
 3. Parameters
