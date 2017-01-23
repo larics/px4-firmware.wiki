@@ -1,3 +1,3 @@
 1. Temperature sensor
-    * temperature should be in range from -55 to 150
-    * 95 deg celsius is ideal operating temp, 120 deg celsius is still ok, 145 deg celsius is dangerous
+    * temperature should be in range from -55°C to 150°C
+    * 95°C is ideal operating temp, 120°C is still ok, 145°C is dangerous
