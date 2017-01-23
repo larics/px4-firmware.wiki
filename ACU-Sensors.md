@@ -17,18 +17,18 @@
     * range: [0, 100]
     * type: uint8
     * frequency: 20 Hz
-5. Throttle dynamixel error
+5. Throttle and Choke dynamixel error
     * type: uint8
     * frequency: 20 Hz
     * It displays the error status occurred during the operation of Dynamixel. The meaning of each bit is described in the below table.
 
 | Bit        | Name           | Contents  |
-| ------------- |:-------------:| -----:|
-| 7      | right-aligned | $1600 |
-| 6      | centered      |   $12 |
-| 5 | are neat      |    $1 |
-| 4 | are neat      |    $1 |
-| 3 | are neat      |    $1 |
-| 2 | are neat      |    $1 |
-| 1 | are neat      |    $1 |
-| 0 | are neat      |    $1 |
+| :-------------: |:-------------:| -----|
+| 7      | Responding Error | In case that dynamixel doesn't respond within 0.25 seconds, it is set as 1 |
+| 6      | Instruction Error      |   $12 |
+| 5 | Overload Error      |    $1 |
+| 4 | Checksum Error      |    $1 |
+| 3 | Range Error      |    $1 |
+| 2 | Overheating Error      |    $1 |
+| 1 | Angle Limit Error      |    $1 |
+| 0 | Input Voltage Error      |    $1 |
