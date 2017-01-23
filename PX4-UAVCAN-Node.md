@@ -18,7 +18,10 @@
 
 
 2. Published topics
-    * sensors_acu
+    * [left_gas_motor_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/gas_motor_status.msg)
+    * [right_gas_motor_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/gas_motor_status.msg)
+    * [back_gas_motor_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/gas_motor_status.msg)
+    * [front_gas_motor_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/gas_motor_status.msg)
     * mission_status
 
 3. Parameters
