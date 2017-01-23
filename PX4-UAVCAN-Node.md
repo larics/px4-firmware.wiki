@@ -1,4 +1,3 @@
-### px4_uavcan_node
 1. Subscribed topics
     * sensors_range_flag (from [[sensors_sm | Sensors check state machine]])  
     * sensors_timeout_flag (from [[sensors_sm | Sensors check state machine]])
