@@ -29,8 +29,6 @@
     * mission_status
 
 3. Parameters
-    
-Dynamixel error code:
     * bit 7 - Responding Error - In case that dynamixel doesn't respond within 0.25 seconds, it is set as 1
     * bit 6 - Instruction Error - In case of sending an undefined instruction or delivering the action command without the reg_write command, it is set as 1.
     * bit 5 - Overload Error - When the current load cannot be controlled by the set Torque, it is set as 1
