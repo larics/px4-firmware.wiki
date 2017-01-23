@@ -22,6 +22,14 @@
     * [right_gas_motor_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/gas_motor_status.msg)
     * [back_gas_motor_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/gas_motor_status.msg)
     * [front_gas_motor_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/gas_motor_status.msg)
+    * [left_moving_mass_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/moving_mass_status.msg)
+    * [right_moving_mass_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/moving_mass_status.msg)
+    * [back_moving_mass_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/moving_mass_status.msg)
+    * [front_moving_mass_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/moving_mass_status.msg)
+    * [left_arm_control_unit_power_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/arm_control_unit_power_status.msg)
+    * [right_arm_control_unit_power_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/arm_control_unit_power_status.msg)
+    * [back_arm_control_unit_power_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/arm_control_unit_power_status.msg)
+    * [front_arm_control_unit_power_status](https://github.com/larics/px4-firmware/blob/morus_master/msg/morus/arm_control_unit_power_status.msg)
     * mission_status
 
 3. Parameters
