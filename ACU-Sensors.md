@@ -14,8 +14,8 @@
     * type: float
     * frequency: 20 Hz
 4. Fuel level
-    * range: [0, 100]
-    * type: uint8
+    * range: [0, 1]
+    * type: float32
     * frequency: 20 Hz
 5. Throttle and Choke dynamixel error
     * type: uint8
