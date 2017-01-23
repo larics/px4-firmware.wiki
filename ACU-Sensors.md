@@ -1,4 +1,4 @@
-1. Temperature
+1. Temperature (left and right cylinder)
     * range: [-55, 150]
     * unit: °C
     * type: float
