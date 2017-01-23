@@ -1,4 +1,4 @@
-1. Temperature sensor
+# Temperature sensor
 
     
     * bit 7 - Responding Error - In case that dynamixel doesn't respond within 0.25 seconds, it is set as 1
